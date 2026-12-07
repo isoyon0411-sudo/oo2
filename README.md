@@ -1,11 +1,21 @@
-<div align="center">
+# 영양교육 지도안·루브릭 코치 (수업 도우미)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+선생님을 위한 영양교육 지도안 점검·루브릭 초안 웹앱과 Gemini 안내 챗봇입니다.
 
-  <h1>Built with AI Studio</h2>
+## Vercel 배포 방법
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. 이 프로젝트 파일들을 GitHub 저장소에 업로드합니다.
+2. [Vercel](https://vercel.com) 대시보드에서 **Add New > Project**를 선택하고 GitHub 저장소를 연결합니다.
+3. **Environment Variables**에 아래 환경변수를 등록한 뒤 **Deploy**를 실행합니다.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+| 변수명 | 설명 | 예시 값 |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | Google Gemini API 키 | (본인의 API 키 입력) |
+| `GEMINI_MODEL` | 사용할 Gemini 모델 ID | `gemini-4-hydrogen` |
 
-</div>
+## 로컬 실행
+
+```bash
+npm install
+npm run dev
+```
